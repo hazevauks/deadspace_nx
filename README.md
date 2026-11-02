@@ -6,8 +6,8 @@
 
 **Dead Space: Sabotage on Nintendo Switch**
 
-An unofficial Nintendo Switch wrapper for the Android version of
-**Dead Space** (2011), the mobile game also known as *Dead Space: Sabotage*.
+Unofficial Nintendo Switch wrapper for the Android version of
+**Dead Space** (2011), also known as *Dead Space: Sabotage*.
 
 [![Switch](https://img.shields.io/badge/Nintendo_Switch-Homebrew-E60012?style=for-the-badge&logo=nintendoswitch&logoColor=white)](#)
 [![Version](https://img.shields.io/badge/Version-0.1.5-4C8BF5?style=for-the-badge)](#)
@@ -19,21 +19,17 @@ An unofficial Nintendo Switch wrapper for the Android version of
 ---
 
 The port is called *Dead Space: Sabotage* so that it is not taken for the 2008
-console game: this is the mobile one, by IronMonkey Studios. It is built on
-the [android32](https://github.com/aks796/android32) runtime. It is an early
-release: [docs/release-completion.md](docs/release-completion.md) lists what
-is done and what is not, [NOTES.md](NOTES.md) how it works.
+console game.
 
 The port is a wrapper: it loads the game's own code from your APK and gives
-it what it expects from Android. **No game files are included.** You need
-your own copy of the game.
+it what it expects from Android. 
 
 ## What you need
 
 - A Switch with Atmosphère and [sphaira](https://github.com/ITotalJustice/sphaira)
 - Your own APK of **Dead Space 1.2.0** (`com.eamobile.deadspace_full_azn`, the
   Amazon Appstore build, about 295 MB with the game's data inside). Other
-  builds are not supported yet.
+  builds are not supported.
 - About 350 MB free on the SD card besides the APK, for the first start.
 
 ## Installing
@@ -57,7 +53,7 @@ To remove it, delete `sd:/switch/deadspace_nx/` and the folder under
 | Left stick | move |
 | Right stick | look, aim |
 | L / ZL (hold) | aim |
-| ZR | fire while aiming; melee otherwise |
+| ZR | fire while aiming; melee |
 | R | the weapon's other mode, while aiming |
 | B | interact (doors, items), confirm |
 | A | kinesis (again: throw) |
@@ -72,20 +68,14 @@ To remove it, delete `sd:/switch/deadspace_nx/` and the folder under
 | + and − together | the port's settings |
 | Touch screen | as on a phone (handheld) |
 
-In the menus (the title screens, the pause menu, the RIG, the store, a
-question asked in a level) the
-sticks and the D-pad move a pointer: **A** touches what is under it, **B**
+In the menus the sticks and the D-pad move a pointer: **A** touches what is under it, **B**
 goes back.
 
-Motion aiming turns the camera with the controller's gyroscope (the console's
-own in handheld mode). It is off until the left stick is clicked; a disc at
-the top of the screen says on, a ring off. By default it counts only while
-the aim button is held.
+Motion aiming turns the camera with the controller's gyroscope. It is off until the left stick is clicked; By default it counts only while the aim button is held.
 
 ## Settings
 
-**+ and − pressed together** open the port's settings over the game (a level
-is paused first): the camera's sensitivity, motion aiming on or off, its
+**+ and − pressed together** open the port's settings over the game: the camera's sensitivity, motion aiming on or off, its
 sensitivity, whether it counts only while aiming, and its two directions.
 Up and down choose, left and right change, **B** closes and saves.
 
